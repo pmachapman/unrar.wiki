@@ -78,8 +78,6 @@ which means 0 with continuation flag set.</p>
 <h3 id="hex">Hexadecimal values</h3>
 <p>We use 0x prefix to define hexadecimal values, such as 0xf000</p>
 
-</body>
-
 <h2 id="arcstruct">General archive structure</h2>
 
 <h3 id="genblock">General archive block format</h3>
