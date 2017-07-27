@@ -1,5 +1,3 @@
-<h1>RAR 5.0 archive format</h1>
-
 <p>Here we describe basic data structures of archive format introduced
 in RAR 5.0. If you need information about algorithms or more detailed
 information on data structures, please use UnRAR source code.</p>
